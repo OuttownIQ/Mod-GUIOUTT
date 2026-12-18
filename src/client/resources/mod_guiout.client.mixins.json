@@ -1,0 +1,12 @@
+{
+ "required": true,
+ "package": "com.outtowniq.guiout.mixin.client",
+ "compatibilityLevel": "JAVA_21",
+ "client": [
+  "InGameHudMixin",
+  "ChatHudMixin"
+ ],
+ "injectors": {
+  "defaultRequire": 1
+ }
+}
