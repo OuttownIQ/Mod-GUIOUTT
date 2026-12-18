@@ -58,4 +58,4 @@ private void guiout$renderPingHud(DrawContext context, RenderTickCounter tickCou
  int w = client.textRenderer.getWidth(text) + 10;
  context.fill(6, 6, 6 + w, 20, bg);
  context.drawTextWithShadow(client.textRenderer, text, 11, 9, 0xFFFFFF);
-}
+}}

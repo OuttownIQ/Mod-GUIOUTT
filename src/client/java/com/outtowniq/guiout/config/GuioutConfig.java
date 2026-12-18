@@ -113,4 +113,4 @@ public static void save() {
  try (FileWriter writer = new FileWriter(FILE)) {
   GSON.toJson(INSTANCE, writer);
  } catch (Exception ignored) {}
-}
+}}
